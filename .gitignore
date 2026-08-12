@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+logs/
+outputs/
+evaluation_results/
+wandb/
+LoRA-GA/
+LoRA-Pro/
+*.zip
+.DS_Store
