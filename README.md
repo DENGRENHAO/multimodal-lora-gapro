@@ -305,4 +305,4 @@ python evaluate.py \
 ```
 ## Context
 
-Final project for the Multimodal AI course at NTU (Fall 2025), a team project. This repository contains my own code (the unified training/evaluation framework combining LoRA-GA and LoRA-Pro on LLaVA and Qwen-VL); the LoRA-GA and LoRA-Pro libraries are third-party. Cleaned up and documented for release.
+Final project for the Multimodal AI course at NTU (Fall 2025), taught by Prof. Shao-Yuan Lo; a four-person team project. I was responsible for studying LoRA-GA and LoRA-Pro, integrating them into the combined LoRA-GA-Pro method, and the analysis; my teammates ran the other experiments and wrote the report. This repository contains my own code — the unified training/evaluation framework combining LoRA-GA and LoRA-Pro on LLaVA and Qwen-VL; the LoRA-GA and LoRA-Pro libraries are third-party. Cleaned up and documented for release.
